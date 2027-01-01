@@ -6,4 +6,4 @@ window.QUATRO_CONFIG = {
   authKey: "echo.auth.v1"
 };
 // Facultatif, connexion Google : window.QUATRO_GOOGLE = { clientId: "xxxx.apps.googleusercontent.com" };
-window.QUATRO_GOOGLE = { clientId: "836770013207-36hkr97bdd04hoju89k9059fjtvuqb34.apps.googleusercontent.com" };
+window.QUATRO_GOOGLE = { clientId: "247925357136-vqdqs3n44dnc2t8ad21ldn2p1vi7ieh9.apps.googleusercontent.com" };
